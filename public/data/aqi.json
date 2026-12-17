@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T22:41:47.366Z",
-    "next_update_at": "2026-12-16T23:41:47.366Z",
+    "generated_at": "2026-12-17T03:21:05.526Z",
+    "next_update_at": "2026-12-17T04:21:05.526Z",
     "sources": [
       "WAQI",
       "Open-Meteo"
@@ -15,7 +15,7 @@
     }
   },
   "current": {
-    "aqi": 161,
+    "aqi": 148,
     "category": "Moderate",
     "dominant_pollutant": "pm25",
     "station": {
@@ -26,85 +26,49 @@
       {
         "id": "pm25",
         "display_name": "PM2.5",
-        "value": 180.7,
+        "value": 188.1,
         "unit": "µg/m³",
         "category": "Very Poor"
       },
       {
         "id": "pm10",
         "display_name": "PM10",
-        "value": 183.5,
+        "value": 190.5,
         "unit": "µg/m³",
         "category": "Moderate"
       },
       {
         "id": "no2",
         "display_name": "NO₂",
-        "value": 61.5,
+        "value": 41.2,
         "unit": "µg/m³",
         "category": "Satisfactory"
       },
       {
         "id": "so2",
         "display_name": "SO₂",
-        "value": 41.3,
+        "value": 38.2,
         "unit": "µg/m³",
-        "category": "Satisfactory"
+        "category": "Good"
       },
       {
         "id": "co",
         "display_name": "CO",
-        "value": 0.91,
+        "value": 1.16,
         "unit": "mg/m³",
-        "category": "Good"
+        "category": "Satisfactory"
       },
       {
         "id": "o3",
         "display_name": "O₃",
-        "value": 21,
+        "value": 62,
         "unit": "µg/m³",
-        "category": "Good"
+        "category": "Satisfactory"
       }
     ]
   },
   "forecast": {
     "hourly": [
-      {
-        "time": "2026-12-17T04:00+05:30",
-        "pm25": 180.2,
-        "pm10": 183.5,
-        "no2": 56.6,
-        "o3": 21,
-        "so2": 39.1,
-        "co": 0.82
-      },
-      {
-        "time": "2026-12-17T05:00+05:30",
-        "pm25": 185.3,
-        "pm10": 188.6,
-        "no2": 52,
-        "o3": 25,
-        "so2": 37.6,
-        "co": 0.8
-      },
-      {
-        "time": "2026-12-17T06:00+05:30",
-        "pm25": 196,
-        "pm10": 198.8,
-        "no2": 49.1,
-        "o3": 32,
-        "so2": 37.8,
-        "co": 0.91
-      },
-      {
-        "time": "2026-12-17T07:00+05:30",
-        "pm25": 208.2,
-        "pm10": 211.4,
-        "no2": 46.6,
-        "o3": 43,
-        "so2": 38.8,
-        "co": 1.09
-      },
       {
         "time": "2026-12-17T08:00+05:30",
         "pm25": 188.1,
@@ -338,6 +302,42 @@
         "o3": 91,
         "so2": 23.8,
         "co": 0.85
+      },
+      {
+        "time": "2026-12-18T10:00+05:30",
+        "pm25": 119.2,
+        "pm10": 122,
+        "no2": 9.1,
+        "o3": 133,
+        "so2": 27.3,
+        "co": 0.73
+      },
+      {
+        "time": "2026-12-18T11:00+05:30",
+        "pm25": 109.4,
+        "pm10": 112.2,
+        "no2": 5.7,
+        "o3": 165,
+        "so2": 29.7,
+        "co": 0.64
+      },
+      {
+        "time": "2026-12-18T12:00+05:30",
+        "pm25": 94.3,
+        "pm10": 96.6,
+        "no2": 3.5,
+        "o3": 178,
+        "so2": 29.9,
+        "co": 0.59
+      },
+      {
+        "time": "2026-12-18T13:00+05:30",
+        "pm25": 76.8,
+        "pm10": 79.2,
+        "no2": 2.1,
+        "o3": 180,
+        "so2": 28.9,
+        "co": 0.56
       }
     ]
   }
